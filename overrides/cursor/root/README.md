@@ -22,6 +22,8 @@ Add the **`gleanwork/cursor-plugins`** marketplace in Cursor, then install the
 **`glean`** plugin (and **`glean-dev-docs`** if you build with Glean). Once
 installed, ask Cursor to "set up Glean" and complete the browser OAuth flow.
 
+For hosted Cursor Cloud Agents, [connect directly to your Glean MCP server](glean#use-glean-in-hosted-cursor-cloud-agents).
+
 ## Plugins
 
 | Plugin | Description |
